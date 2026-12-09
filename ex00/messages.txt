@@ -1,0 +1,38 @@
+Tool used: claude ai
+
+
+Original prompt:write me an email for my boss,dinner idea and explain pensions
+
+
+Result:
+1- asking the boss for a few minutes meeting about work matters in the next couple of days if possible 
+2- gave me a resipe to cook one-pan lemon garlic chicken with roasted potatoes
+3- explains pension in general 
+   it explained 
+   1-State pensions
+   2-Defined benefit
+   3-Defined contribution
+   4-Personal pensions
+   
+   
+Improved prompt:
+1- sent an email asking Marek how Lumio's move to Magrathea will work
+2- give me a dinner idea : a meal for my household of 4, including 2 children, quick to make between two moving boxes
+3- for pensions: explain them simply to my 9-year-old, who is asking me why her grandmother
+doesn't work any more.
+
+
+Result:
+1-gave me an email asking mark about Lumio's move to Magrathea
+  the email included questions about 
+      1-The exact date and time of the move, and whether it is the same for everyone or staggered by team.
+      2-What each of us needs to prepare beforehand (paperwork, equipment, belongings, handover of ongoing projects, etc.)
+      3- What the company covers: travel for me and my family, transport of our belongings, temporary or permanent housing, and any relocation allowance.
+      4-How the transition will work at the office, in particular who will be available during the move and when we are expected to be operational again.
+2-gave me a resipe and Ingredients (for 4) for cooking one-pot tomato and cheese pasta with chicken sausage or chickpeas
+3-explains how Grandma worked for a very long time a little bit of money from every paycheck was put aside in a special savings box. Now that she's retired that box pays her a bit of money every month, so she doesn't have to work anymore. That money is called a pension
+
+
+What made the difference:
+the main thing that made the diffrence is giving the AI the needed context so now it no longer give me a generic answers but to my current need.
+
